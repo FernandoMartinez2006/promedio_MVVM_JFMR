@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="IMC_MVVM_JFMR.Views.promedioPage"
+             Title="Promedio">
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="16">
+            <Label Text="Calcular promedio" FontSize="26" FontAttributes="Bold" />
+            <!-- TwoWay lleva lo escrito al ViewModel. -->
+            <Label Text="Calificación 1" />
+            <Entry Placeholder="Ejemplo: 8.5" Keyboard="Numeric" Text="{Binding Cal1, Mode=TwoWay}" />
+            <Label Text="Calificación 2" />
+            <Entry Placeholder="Ejemplo: 9.0" Keyboard="Numeric" Text="{Binding Cal2, Mode=TwoWay}" />
+            <Label Text="Calificación 3" />
+            <Entry Placeholder="Ejemplo: 7.5" Keyboard="Numeric" Text="{Binding Cal3, Mode=TwoWay}" />
+            <!-- El botón ejecuta el comando del ViewModel. -->
+            <Button Text="Calcular Promedio" Command="{Binding CalcularPromedioCommand}" />
+            <!-- El Label muestra los cambios de Promedio. -->
+            <Label Text="{Binding Promedio}" FontSize="22" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
